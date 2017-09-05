@@ -1,7 +1,9 @@
 # 🍓🍨 Candy Apocalipse Wiki! 🍨🍓
 ![](https://media.giphy.com/media/t7xCq4dNUdq9O/giphy.gif) 
 
+
 .
+
 Welcome to the Candy Apocalipse wiki! Check the updates here ♥ 
 Bem vindo à pagina do jogo da Bárbara e da Carol Ruiz, aqui postaremos as novidades e atualizações do jogo! :)
 
