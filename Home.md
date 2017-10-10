@@ -14,7 +14,7 @@ Bem vindo à pagina do jogo da Bárbara e da Carol Ruiz, aqui postaremos as novi
 O palhaço está com fome!!! Dê os doces pra ele comer 🍡 
 
 
-# 🍭 Nome do projeto: Candy Apocalipse 🍭 
+# 🍭 Nome do projeto: Candy Clown Apocalipse 🍭 
 
 Descreva aqui o que é o jogo qual é o objetivo do jogo. Descreva a motivação do projeto e como se deu o seu processo criativo. A motivação e o processo de criação do jogo podem ser separados em subtópicos.
 
