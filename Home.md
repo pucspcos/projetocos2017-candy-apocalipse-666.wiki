@@ -7,8 +7,7 @@ Welcome to the Candy CLown Apocalipse wiki! Check the updates here ♥
 
 Bem vindo à pagina do jogo da Bárbara e da Carol Ruiz, aqui postaremos as novidades e atualizações do jogo! :)
 
-![](https://drive.google.com/open?id=0B8DzX6_UCoOEMXptX2pSUjlmS3c)
-
+![](https://lh5.googleusercontent.com/kKMzOMPzBBNJbjPQnIOgtkBFl_lwPclxAaj5Rhtx7YtjaWn2WuLH1aFzPEQdkhxUGTLkA4JH2FUAVO0=w1366-h637)
 
 
 # 🍪 Sobre o Jogo 🍪
