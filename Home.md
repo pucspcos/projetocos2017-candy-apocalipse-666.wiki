@@ -1,9 +1,9 @@
-# 🍓🍨 Candy Apocalipse Wiki! 🍨🍓
+# 🍓🍨 Candy CLown Apocalipse Wiki! 🍨🍓
 ![](https://media.giphy.com/media/t7xCq4dNUdq9O/giphy.gif) 
 
 .
 
-Welcome to the Candy Apocalipse wiki! Check the updates here ♥ 
+Welcome to the Candy CLown Apocalipse wiki! Check the updates here ♥ 
 
 Bem vindo à pagina do jogo da Bárbara e da Carol Ruiz, aqui postaremos as novidades e atualizações do jogo! :)
 
@@ -12,7 +12,8 @@ Bem vindo à pagina do jogo da Bárbara e da Carol Ruiz, aqui postaremos as novi
 
 
 # 🍪 Sobre o Jogo 🍪
-Um apocalipse delicioso e fofo!
+O palhaço está com fome!!! Dê os doces pra ele comer 🍡 
+
 
 # 🍭 Nome do projeto: Candy Apocalipse 🍭 
 
