@@ -16,15 +16,24 @@ O palhaço está com fome!!! Dê os doces pra ele comer 🍡
 
 # 🍭 Nome do projeto: Candy Clown Apocalipse 🍭 
 
-Descreva aqui o que é o jogo qual é o objetivo do jogo. Descreva a motivação do projeto e como se deu o seu processo criativo. A motivação e o processo de criação do jogo podem ser separados em subtópicos.
+(Descreva aqui o que é o jogo qual é o objetivo do jogo. Descreva a motivação do projeto e como se deu o seu processo criativo. A motivação e o processo de criação do jogo podem ser separados em subtópicos.)
 
-## 🍩  Motivação: Desenvolver e aprender sempre!
+Nós amamos doces e palhaços... E terror também. Decidimos unir os temas neste jogo colorido e assustador!
+
+Design e arte: Caroline Ruiz
+Programação: Bárbara Brito
+
+## 🍩  Motivação: 
+
+Desenvolver e aprender sempre!
 
 ## 🍩 Processo de criação do jogo: 
 
+- Concept
 - Arte
 - Design
 - Programação
+- Revisão
 
 ![](http://rs149.pbsrc.com/albums/s49/x0teeheex3/1zq3fhx_th.gif~c200)
 
