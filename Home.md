@@ -7,7 +7,7 @@ Welcome to the **Candy CLown Apocalipse** wiki! Check the updates here ♥
 
 Bem vindo à pagina do jogo da Bárbara Brito e da Carol Ruiz, aqui postaremos as novidades e atualizações do jogo! :)
 
-![](https://lh5.googleusercontent.com/kKMzOMPzBBNJbjPQnIOgtkBFl_lwPclxAaj5Rhtx7YtjaWn2WuLH1aFzPEQdkhxUGTLkA4JH2FUAVO0=w1366-h637)
+![](https://raw.githubusercontent.com/pucspcos/projetocos2017-candy-apocalipse-666/99e4448954edef783ccb75d7c2ce66396e754f9e/gato.png)
 
 
 # 🍪 Sobre o Jogo 🍪
