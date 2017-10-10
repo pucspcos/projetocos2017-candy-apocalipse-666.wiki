@@ -3,9 +3,9 @@
 
 .
 
-Welcome to the Candy CLown Apocalipse wiki! Check the updates here ♥ 
+Welcome to the **Candy CLown Apocalipse** wiki! Check the updates here ♥ 
 
-Bem vindo à pagina do jogo da Bárbara e da Carol Ruiz, aqui postaremos as novidades e atualizações do jogo! :)
+Bem vindo à pagina do jogo da Bárbara Brito e da Carol Ruiz, aqui postaremos as novidades e atualizações do jogo! :)
 
 ![](https://lh5.googleusercontent.com/kKMzOMPzBBNJbjPQnIOgtkBFl_lwPclxAaj5Rhtx7YtjaWn2WuLH1aFzPEQdkhxUGTLkA4JH2FUAVO0=w1366-h637)
 
@@ -14,11 +14,11 @@ Bem vindo à pagina do jogo da Bárbara e da Carol Ruiz, aqui postaremos as novi
 O palhaço está com fome!!! Dê os doces pra ele comer 🍡 
 
 
-# 🍭 Nome do projeto: Candy Clown Apocalipse 🍭 
+# 🍭 Candy Clown Apocalipse 🍭 
 
 (Descreva aqui o que é o jogo qual é o objetivo do jogo. Descreva a motivação do projeto e como se deu o seu processo criativo. A motivação e o processo de criação do jogo podem ser separados em subtópicos.)
 
-Nós amamos doces e palhaços... E terror também. Decidimos unir os temas neste jogo colorido e assustador!
+Nós amamos doces e palhaços... E terror também! Decidimos unir os temas neste jogo colorido e assustador para uma diversão bizarra e kawaii!
 
 Design e arte: Caroline Ruiz
 Programação: Bárbara Brito
