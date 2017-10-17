@@ -48,4 +48,7 @@ Indique como desenvolver e como pode ser compilado o projeto do jogo. Indique ne
 
 Indique o link do projeto no Itch IO https://itch.io.
 
-![](http://img7.laughinggif.com/pic/HTTP3M2LmZhdmltLmNvbS9vcmlnLzE1MDgxNi9jdXRlLWdpZi1rYXdhaWktdGhhbmsteW91LWZvci1mb2xsb3dpbmctRmF2aW0uY29tLTMxMjc2NDYuZ2lm.gif)
+![]
+
+![](https://media.tenor.com/images/c7cd589003bf6005466cf9d14e3423d9/tenor.gif)
+(http://img7.laughinggif.com/pic/HTTP3M2LmZhdmltLmNvbS9vcmlnLzE1MDgxNi9jdXRlLWdpZi1rYXdhaWktdGhhbmsteW91LWZvci1mb2xsb3dpbmctRmF2aW0uY29tLTMxMjc2NDYuZ2lm.gif)
