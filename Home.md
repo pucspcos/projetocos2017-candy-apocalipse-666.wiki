@@ -7,16 +7,13 @@ Welcome to the **Candy CLown Apocalipse** wiki! Check the updates here ♥
 
 Bem vindo à pagina do jogo da Bárbara Brito e da Carol Ruiz, aqui postaremos as novidades e atualizações do jogo! :)
 
-![](https://raw.githubusercontent.com/pucspcos/projetocos2017-candy-apocalipse-666/99e4448954edef783ccb75d7c2ce66396e754f9e/gato.png)
-
 
 # 🍪 Sobre o Jogo 🍪
-O palhaço está com fome!!! Dê os doces pra ele comer 🍡 
+O palhaço está com fome!!! Dê os doces e comidinhas pra ele comer 🍡 
 
+![](https://media.giphy.com/media/xT9IgvEOwRzUcZDRiU/giphy.gif)
 
 # 🍭 Candy Clown Apocalipse 🍭 
-
-(Descreva aqui o que é o jogo qual é o objetivo do jogo. Descreva a motivação do projeto e como se deu o seu processo criativo. A motivação e o processo de criação do jogo podem ser separados em subtópicos.)
 
 Nós amamos doces e palhaços... E terror também! Decidimos unir os temas neste jogo colorido e assustador para uma diversão bizarra e kawaii!
 
@@ -39,7 +36,7 @@ Desenvolver e aprender sempre!
 
 # 🎂🍰  Como Jogar 🍰 🎂
 
-Descrever como jogar. Coloque imagens necessárias caso seja necessário.
+Guie o palhaço para as comidas mas cuidado com os items santos!
 
 # 🍫🍬 Como compilar o jogo🍬 🍫 
 
@@ -50,7 +47,5 @@ Indique como desenvolver e como pode ser compilado o projeto do jogo. Indique ne
 # 🍧🍿 Novidades sobre o projeto 🍿🍧
 
 Indique o link do projeto no Itch IO https://itch.io.
-
-OBS: Em todo o documento pode ser incluído imagens explicativas, caso necessário.
 
 ![](http://img7.laughinggif.com/pic/HTTP3M2LmZhdmltLmNvbS9vcmlnLzE1MDgxNi9jdXRlLWdpZi1rYXdhaWktdGhhbmsteW91LWZvci1mb2xsb3dpbmctRmF2aW0uY29tLTMxMjc2NDYuZ2lm.gif)
