@@ -18,6 +18,7 @@ O palhaço está com fome!!! Dê os doces e comidinhas pra ele comer 🍡
 Nós amamos doces e palhaços... E terror também! Decidimos unir os temas neste jogo colorido e assustador para uma diversão bizarra e kawaii!
 
 Design e arte: Caroline Ruiz
+
 Programação: Bárbara Brito
 
 ## 🍩  Motivação: 
@@ -36,7 +37,7 @@ Desenvolver e aprender sempre!
 
 # 🎂🍰  Como Jogar 🍰 🎂
 
-Guie o palhaço para as comidas mas cuidado com os items santos!
+Guie o palhaço para as comidas mas cuidado com os items santos! Eles machucam o palhaço. Se perder muitos doces, você morre. 
 
 # 🍫🍬 Como compilar o jogo🍬 🍫 
 
