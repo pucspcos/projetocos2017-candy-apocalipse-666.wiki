@@ -41,9 +41,8 @@ Guie o palhaço para as comidas mas cuidado com os items santos! Eles machucam o
 Indique como desenvolver e como pode ser compilado o projeto do jogo. Indique nesta seção as restrições de compilação do projeto, ou seja, indique a versão de Unity 3D que foi utilizada para compilar a última versão do projeto e/ou outras ferramentas externas necessárias para modificar e compilar o projeto.
 
 
-# 🍧🍿 Novidades sobre o projeto 🍿🍧
+# 🍧🍿 Itch IO 🍿🍧
 
-Indique o link do projeto no Itch IO https://itch.io.
 
 https://babychan.itch.io/candy-apoclipse-666
 
