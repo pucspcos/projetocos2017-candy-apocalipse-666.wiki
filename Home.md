@@ -8,6 +8,7 @@ Bem vindo à pagina do jogo da Bárbara Brito e da Carol Ruiz, aqui postaremos a
 
 # 🍪 Sobre o Jogo 🍪
 O palhaço está com fome!!! Dê os doces e comidinhas pra ele comer 🍡 
+Você precisa coltar os doces e evitar os objetos estranhos
 
 
 # 🍭 Candy Clown Apocalipse 🍭 
@@ -46,3 +47,11 @@ Indique o link do projeto no Itch IO https://itch.io.
 
 https://babychan.itch.io/candy-apoclipse-666
 
+
+
+FONTES:
+
+FANART de IT- A COISA por Caroline Ruiz
+Imagens e assets: Caroline Ruiz
+Código: Bárbara Brito
+ícones: Microsoft Royalty free
